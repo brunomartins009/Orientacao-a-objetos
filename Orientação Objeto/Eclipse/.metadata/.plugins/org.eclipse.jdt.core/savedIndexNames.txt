@@ -1,0 +1,4 @@
+INDEX VERSION 1.131+/home/2020.1.08.006/Desktop/Eclipse/.metadata/.plugins/org.eclipse.jdt.core
+1865797976.index
+280625949.index
+2171573779.index
